@@ -19,13 +19,13 @@ Source of truth for "where we are". The daily agent reads **Progress**, teaches 
 
 ## Progress
 
-- `day_number`: 30
+- `day_number`: 31
 - `week_number`: 7
-- `last_lesson_index`: 28
+- `last_lesson_index`: 29
 - `part`: (none)
-- `last_sent_date`: 2026-11-30
-- `last_topic`: L28 Monte Carlo; antithetic and control variates
-- `last_lesson_file`: lessons/2026-11-30.md
+- `last_sent_date`: 2026-12-01
+- `last_topic`: L29 Finite difference methods
+- `last_lesson_file`: lessons/2026-12-01.md
 
 ## Log
 
@@ -61,6 +61,7 @@ Day 27 — 2026-11-25 — L25 Vega and rho; delta-gamma-vega neutral
 Day 28 — 2026-11-26 — L26 Hedging in practice, scenario analysis; Module D review
 Day 29 — 2026-11-27 — L27 Volatility smiles
 Day 30 — 2026-11-30 — L28 Monte Carlo; antithetic and control variates
+Day 31 — 2026-12-01 — L29 Finite difference methods
 
 ## Roadmap (follows Hull's chapter order; chapter titles in *italics*)
 
