@@ -19,13 +19,13 @@ Source of truth for "where we are". The daily agent reads **Progress**, teaches 
 
 ## Progress
 
-- `day_number`: 32
+- `day_number`: 33
 - `week_number`: 7
-- `last_lesson_index`: 30
+- `last_lesson_index`: 31
 - `part`: (none)
-- `last_sent_date`: 2026-12-02
-- `last_topic`: L30 Module E review: trees, Monte Carlo, finite differences
-- `last_lesson_file`: lessons/2026-12-02.md
+- `last_sent_date`: 2026-12-03
+- `last_topic`: L31 Market price of risk
+- `last_lesson_file`: lessons/2026-12-03.md
 
 ## Log
 
@@ -63,6 +63,7 @@ Day 29 — 2026-11-27 — L27 Volatility smiles
 Day 30 — 2026-11-30 — L28 Monte Carlo; antithetic and control variates
 Day 31 — 2026-12-01 — L29 Finite difference methods
 Day 32 — 2026-12-02 — L30 Module E review: trees, Monte Carlo, finite differences
+Day 33 — 2026-12-03 — L31 Market price of risk
 
 ## Roadmap (follows Hull's chapter order; chapter titles in *italics*)
 
