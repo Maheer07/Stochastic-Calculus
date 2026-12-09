@@ -19,13 +19,13 @@ Source of truth for "where we are". The daily agent reads **Progress**, teaches 
 
 ## Progress
 
-- `day_number`: 36
+- `day_number`: 37
 - `week_number`: 8
-- `last_lesson_index`: 34
+- `last_lesson_index`: 35
 - `part`: (none)
-- `last_sent_date`: 2026-12-08
-- `last_topic`: L34 Multiple factors; Black revisited; exchange option
-- `last_lesson_file`: lessons/2026-12-08.md
+- `last_sent_date`: 2026-12-09
+- `last_topic`: L35 Change of numeraire, drift adjustments; Module F review
+- `last_lesson_file`: lessons/2026-12-09.md
 
 ## Log
 
@@ -67,6 +67,7 @@ Day 33 — 2026-12-03 — L31 Market price of risk
 Day 34 — 2026-12-04 — L32 Martingales, equivalent martingale measure, numeraires
 Day 35 — 2026-12-07 — L33 Alternative numeraires: bond and annuity
 Day 36 — 2026-12-08 — L34 Multiple factors; Black's model revisited; exchange option
+Day 37 — 2026-12-09 — L35 Change of numeraire, drift adjustments; Module F review
 
 ## Roadmap (follows Hull's chapter order; chapter titles in *italics*)
 
