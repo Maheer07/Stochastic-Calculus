@@ -120,3 +120,6 @@ Status: none needed
 
 ### 2026-12-11 — re: Day 38 — no reply
 Status: none needed
+
+### 2026-12-11 — Week 8 recap: no reply to Day 39 at recap time
+Status: none needed
