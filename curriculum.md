@@ -19,13 +19,13 @@ Source of truth for "where we are". The daily agent reads **Progress**, teaches 
 
 ## Progress
 
-- `day_number`: 39
-- `week_number`: 8
-- `last_lesson_index`: 37
+- `day_number`: 40
+- `week_number`: 9
+- `last_lesson_index`: 38
 - `part`: (none)
-- `last_sent_date`: 2026-12-11
-- `last_topic`: L37 Barrier options (knock-in/out; in–out parity)
-- `last_lesson_file`: lessons/2026-12-11.md
+- `last_sent_date`: 2026-12-14
+- `last_topic`: L38 Asian and lookback options with Monte Carlo
+- `last_lesson_file`: lessons/2026-12-14.md
 
 ## Log
 
@@ -70,6 +70,7 @@ Day 36 — 2026-12-08 — L34 Multiple factors; Black's model revisited; exchang
 Day 37 — 2026-12-09 — L35 Change of numeraire, drift adjustments; Module F review
 Day 38 — 2026-12-10 — L36 Binary options: cash-or-nothing and asset-or-nothing
 Day 39 — 2026-12-11 — L37 Barrier options (knock-in/out; in–out parity)
+Day 40 — 2026-12-14 — L38 Asian and lookback options with Monte Carlo
 
 ## Roadmap (follows Hull's chapter order; chapter titles in *italics*)
 
