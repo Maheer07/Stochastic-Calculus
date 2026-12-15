@@ -19,13 +19,13 @@ Source of truth for "where we are". The daily agent reads **Progress**, teaches 
 
 ## Progress
 
-- `day_number`: 40
+- `day_number`: 41
 - `week_number`: 9
-- `last_lesson_index`: 38
+- `last_lesson_index`: 39
 - `part`: (none)
-- `last_sent_date`: 2026-12-14
-- `last_topic`: L38 Asian and lookback options with Monte Carlo
-- `last_lesson_file`: lessons/2026-12-14.md
+- `last_sent_date`: 2026-12-15
+- `last_topic`: L39 Module G review: exotics side by side, vega
+- `last_lesson_file`: lessons/2026-12-15.md
 
 ## Log
 
@@ -71,6 +71,7 @@ Day 37 — 2026-12-09 — L35 Change of numeraire, drift adjustments; Module F r
 Day 38 — 2026-12-10 — L36 Binary options: cash-or-nothing and asset-or-nothing
 Day 39 — 2026-12-11 — L37 Barrier options (knock-in/out; in–out parity)
 Day 40 — 2026-12-14 — L38 Asian and lookback options with Monte Carlo
+Day 41 — 2026-12-15 — L39 Module G review: exotics side by side, vega
 
 ## Roadmap (follows Hull's chapter order; chapter titles in *italics*)
 
