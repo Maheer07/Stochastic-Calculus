@@ -19,13 +19,13 @@ Source of truth for "where we are". The daily agent reads **Progress**, teaches 
 
 ## Progress
 
-- `day_number`: 42
+- `day_number`: 43
 - `week_number`: 9
-- `last_lesson_index`: 40
+- `last_lesson_index`: 41
 - `part`: (none)
-- `last_sent_date`: 2026-12-16
-- `last_topic`: L40 Equilibrium short-rate models: Rendleman–Bartter, Vasicek, CIR
-- `last_lesson_file`: lessons/2026-12-16.md
+- `last_sent_date`: 2026-12-17
+- `last_topic`: L41 Bond prices in Vasicek and CIR
+- `last_lesson_file`: lessons/2026-12-17.md
 
 ## Log
 
@@ -73,6 +73,7 @@ Day 39 — 2026-12-11 — L37 Barrier options (knock-in/out; in–out parity)
 Day 40 — 2026-12-14 — L38 Asian and lookback options with Monte Carlo
 Day 41 — 2026-12-15 — L39 Module G review: exotics side by side, vega
 Day 42 — 2026-12-16 — L40 Equilibrium short-rate models: Rendleman–Bartter, Vasicek, CIR
+Day 43 — 2026-12-17 — L41 Bond prices in Vasicek and CIR
 
 ## Roadmap (follows Hull's chapter order; chapter titles in *italics*)
 
