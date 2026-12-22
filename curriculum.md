@@ -19,13 +19,13 @@ Source of truth for "where we are". The daily agent reads **Progress**, teaches 
 
 ## Progress
 
-- `day_number`: 45
+- `day_number`: 46
 - `week_number`: 10
-- `last_lesson_index`: 43
+- `last_lesson_index`: 44
 - `part`: (none)
-- `last_sent_date`: 2026-12-21
-- `last_topic`: L43 HJM and the LIBOR market model; Module H review
-- `last_lesson_file`: lessons/2026-12-21.md
+- `last_sent_date`: 2026-12-22
+- `last_topic`: L44 Merton's jump-diffusion model
+- `last_lesson_file`: lessons/2026-12-22.md
 
 ## Log
 
@@ -76,6 +76,7 @@ Day 42 — 2026-12-16 — L40 Equilibrium short-rate models: Rendleman–Bartter
 Day 43 — 2026-12-17 — L41 Bond prices in Vasicek and CIR
 Day 44 — 2026-12-18 — L42 No-arbitrage models: Ho–Lee, Hull–White; trinomial trees
 Day 45 — 2026-12-21 — L43 HJM and the LIBOR market model; Module H review
+Day 46 — 2026-12-22 — L44 Merton's jump-diffusion model
 
 ## Roadmap (follows Hull's chapter order; chapter titles in *italics*)
 
