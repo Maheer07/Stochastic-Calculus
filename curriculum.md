@@ -19,13 +19,13 @@ Source of truth for "where we are". The daily agent reads **Progress**, teaches 
 
 ## Progress
 
-- `day_number`: 46
+- `day_number`: 47
 - `week_number`: 10
-- `last_lesson_index`: 44
+- `last_lesson_index`: 45
 - `part`: (none)
-- `last_sent_date`: 2026-12-22
-- `last_topic`: L44 Merton's jump-diffusion model
-- `last_lesson_file`: lessons/2026-12-22.md
+- `last_sent_date`: 2026-12-23
+- `last_topic`: L45 Stochastic volatility models and how they generate smiles
+- `last_lesson_file`: lessons/2026-12-23.md
 
 ## Log
 
@@ -77,6 +77,7 @@ Day 43 — 2026-12-17 — L41 Bond prices in Vasicek and CIR
 Day 44 — 2026-12-18 — L42 No-arbitrage models: Ho–Lee, Hull–White; trinomial trees
 Day 45 — 2026-12-21 — L43 HJM and the LIBOR market model; Module H review
 Day 46 — 2026-12-22 — L44 Merton's jump-diffusion model
+Day 47 — 2026-12-23 — L45 Stochastic volatility models and how they generate smiles
 
 ## Roadmap (follows Hull's chapter order; chapter titles in *italics*)
 
