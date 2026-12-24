@@ -19,13 +19,13 @@ Source of truth for "where we are". The daily agent reads **Progress**, teaches 
 
 ## Progress
 
-- `day_number`: 47
+- `day_number`: 48
 - `week_number`: 10
-- `last_lesson_index`: 45
+- `last_lesson_index`: 46
 - `part`: (none)
-- `last_sent_date`: 2026-12-23
-- `last_topic`: L45 Stochastic volatility models and how they generate smiles
-- `last_lesson_file`: lessons/2026-12-23.md
+- `last_sent_date`: 2026-12-24
+- `last_topic`: L46 Implied volatility function (local volatility) model
+- `last_lesson_file`: lessons/2026-12-24.md
 
 ## Log
 
@@ -78,6 +78,7 @@ Day 44 — 2026-12-18 — L42 No-arbitrage models: Ho–Lee, Hull–White; trino
 Day 45 — 2026-12-21 — L43 HJM and the LIBOR market model; Module H review
 Day 46 — 2026-12-22 — L44 Merton's jump-diffusion model
 Day 47 — 2026-12-23 — L45 Stochastic volatility models and how they generate smiles
+Day 48 — 2026-12-24 — L46 Implied volatility function (local volatility) model
 
 ## Roadmap (follows Hull's chapter order; chapter titles in *italics*)
 
