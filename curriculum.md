@@ -19,13 +19,13 @@ Source of truth for "where we are". The daily agent reads **Progress**, teaches 
 
 ## Progress
 
-- `day_number`: 48
+- `day_number`: 49
 - `week_number`: 10
-- `last_lesson_index`: 46
+- `last_lesson_index`: 47
 - `part`: (none)
-- `last_sent_date`: 2026-12-24
-- `last_topic`: L46 Implied volatility function (local volatility) model
-- `last_lesson_file`: lessons/2026-12-24.md
+- `last_sent_date`: 2026-12-25
+- `last_topic`: L47 American options by Monte Carlo (Longstaff–Schwartz)
+- `last_lesson_file`: lessons/2026-12-25.md
 
 ## Log
 
@@ -79,6 +79,7 @@ Day 45 — 2026-12-21 — L43 HJM and the LIBOR market model; Module H review
 Day 46 — 2026-12-22 — L44 Merton's jump-diffusion model
 Day 47 — 2026-12-23 — L45 Stochastic volatility models and how they generate smiles
 Day 48 — 2026-12-24 — L46 Implied volatility function (local volatility) model
+Day 49 — 2026-12-25 — L47 American options by Monte Carlo (Longstaff–Schwartz)
 
 ## Roadmap (follows Hull's chapter order; chapter titles in *italics*)
 
