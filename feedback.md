@@ -156,3 +156,6 @@ Status: none needed
 
 ### 2026-12-25 — re: Day 48 — no reply
 Status: none needed
+
+### 2026-12-25 — Week 10 recap: no reply to Day 49 at recap time
+Status: none needed
